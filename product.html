@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarlNisa Online Shopping</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <img src="file:///C:/Users/HP/OneDrive/Desktop/mid/images/DarlNisa.jpeg" alt="DarlNisa logo" class="logo">
+
+        <div class="container nav">
+            <h3><span>ONLINE </span> SHOPPING</h3>
+            <a href="index.html" class="logo"></a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" aria-current="page">Shop</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <section class="section">
+            <div class="container">
+                <a href="shop.html" class="link">Back to shop</a>
+                <div id="product-detail" class="detail"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> DarlNisa Ghana. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <p class="ship-msg" id="ship-msg"></p>
+            <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="product.js"></script>
+</body>
+
+</html>

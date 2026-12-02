@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarlNisa Online Shopping</title>
+    <meta name="description" content="Thoughtfully made homeware for the kitchen, living room, bath and garden.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <img src="file:///C:/Users/HP/OneDrive/Desktop/Mid/images/DarlNisa.jpeg" alt="DarlNisa logo" class="logo">
+
+        <div class="container nav">
+            <h3><span>ONLINE </span> SHOPPING</h3>
+            <a href="index.html" class="logo"></a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">New autumn collection</p>
+                    <h1>Goods for a slower, warmer home.</h1>
+                    <p class="lead">Small-batch homeware made from natural materials, designed to be used every day and kept for years.</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">Shop the collection</a>
+                        <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+                    </div>
+                </div>
+                <div class="hero-art">
+                   <img src="file:///C:/Users/HP/OneDrive/Desktop/Mid/images/WhatsApp%20Image%202026-11-30%20at%206.15.15%20PM.jpeg" alt="DarlNisa Online Shopping">
+                </div>
+            </div>
+        </section>
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>Free shipping</strong><span>On orders over GH₵1000</span></div>
+                <div><strong>30-day returns</strong><span>No questions asked</span></div>
+                <div><strong>Made to last</strong><span>Natural, durable materials</span></div>
+            </div>
+        </section>
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Bestsellers</h2><a href="shop.html" class="link">View all →</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by room</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>
+        <section class="section" id="about">
+            <div class="container about">
+                <h2>About us</h2>
+                <p>DarlNisa delivers innovative, convinient and affordable Online
+                    services to consumers in Ghana that help them fulfil their
+                    everyday needs.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> DarlNisa Online Shopping. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <p class="ship-msg" id="ship-msg"></p>
+            <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="home.js"></script>
+</body>
+
+</html>
+
+
+  

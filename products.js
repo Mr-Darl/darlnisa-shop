@@ -11,13 +11,13 @@ const PRODUCTS = [
 
   { id: 5, name: "Super Fast Standing Fan", category: "Living", price: 150, salePrice: 130, hue: 10, featured: true, image: "images/standing%20fan.jpeg" },
 
-  { id: 6, name: "S25 Ultra", category: "Living", price: 950, hue: 45, featured: false, image: "mid/images/s25-Ultra.jpeg" },
+  { id: 6, name: "S25 Ultra", category: "Living", price: 950, hue: 45, featured: false, image: "images/s25-ultra.jpeg" },
 
   { id: 7, name: "smart Phone", category: "Living", price: 800, hue: 38, featured: false, image: "images/samsung%20phone.jpeg" },
 
   { id: 8, name: "Bag and a Pair of shoes", category: "Fashion", price: 120, salePrice: 100, hue: 330, featured: true, image: "images/fashion.jpeg" },
 
-  { id: 9, name: "Cotton Bath Towel", category: "Bath", price: 74, hue: 190, featured: false, image: "mid/images/bath-towel.jpeg" },
+  { id: 9, name: "Cotton Bath Towel", category: "Bath", price: 74, hue: 190, featured: false, image: "images/bath-towel.jpeg" },
 
   { id: 10, name: "Marble Soap Dish", category: "Bath", price: 97, hue: 260, featured: false, image: "images/soap%20Dish.jpeg" },
 
@@ -31,7 +31,7 @@ const PRODUCTS = [
 
   { id: 15, name: "Earpod and Smart watch", category: "Living", price: 100, hue: 25, featured: true, image: "images/appliance.jpeg" },
 
-  { id: 16, name: "Men's T-Shirt Gradient Color style", category: "Fashion", price: 45, hue: 25, featured: true, image: "mid/images/mens-tshirt.jpeg" },
+  { id: 16, name: "Men's T-Shirt Gradient Color style", category: "Fashion", price: 45, hue: 25, featured: true, image: "images/mens-tshirt.jpeg" },
 
   { id: 17, name: "Girl's Strappy Dress", category: "Fashion", price: 36, hue: 25, featured: true, image: "images/Dress.jpeg" },
 

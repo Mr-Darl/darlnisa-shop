@@ -17,7 +17,7 @@ const PRODUCTS = [
 
   { id: 8, name: "Bag and a Pair of shoes", category: "Fashion", price: 120, salePrice: 100, hue: 330, featured: true, image: "images/fashion.jpeg" },
 
-  { id: 9, name: "Cotton Bath Towel", category: "Bath", price: 74, hue: 190, featured: false, image: "mid/images/towel.jpeg" },
+  { id: 9, name: "Cotton Bath Towel", category: "Bath", price: 74, hue: 190, featured: false, image: "mid/images/bath-towel.jpeg" },
 
   { id: 10, name: "Marble Soap Dish", category: "Bath", price: 97, hue: 260, featured: false, image: "images/soap%20Dish.jpeg" },
 

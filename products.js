@@ -11,7 +11,7 @@ const PRODUCTS = [
 
   { id: 5, name: "Super Fast Standing Fan", category: "Living", price: 150, salePrice: 130, hue: 10, featured: true, image: "images/standing%20fan.jpeg" },
 
-  { id: 6, name: "S25 Ultra", category: "Living", price: 950, hue: 45, featured: false, image: "mid/images/s25%20Ultra.jpeg" },
+  { id: 6, name: "S25 Ultra", category: "Living", price: 950, hue: 45, featured: false, image: "mid/images/s25-Ultra.jpeg" },
 
   { id: 7, name: "smart Phone", category: "Living", price: 800, hue: 38, featured: false, image: "images/samsung%20phone.jpeg" },
 
@@ -31,7 +31,7 @@ const PRODUCTS = [
 
   { id: 15, name: "Earpod and Smart watch", category: "Living", price: 100, hue: 25, featured: true, image: "images/appliance.jpeg" },
 
-  { id: 16, name: "Men's T-Shirt Gradient Color style", category: "Fashion", price: 45, hue: 25, featured: true, image: "mid/images/mens%20t-shirt.jpeg" },
+  { id: 16, name: "Men's T-Shirt Gradient Color style", category: "Fashion", price: 45, hue: 25, featured: true, image: "mid/images/mens-tshirt.jpeg" },
 
   { id: 17, name: "Girl's Strappy Dress", category: "Fashion", price: 36, hue: 25, featured: true, image: "images/Dress.jpeg" },
 
